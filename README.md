@@ -91,8 +91,11 @@ demo.launch(share=True)
 
 ### OUTPUT:
 
+<img width="2368" height="1698" alt="img1" src="https://github.com/user-attachments/assets/7f282b2c-7fd4-4014-985e-646879ca7757" />
 
-![Uploading img2.png…]()
+<img width="2336" height="1664" alt="img2" src="https://github.com/user-attachments/assets/ecc80587-7f66-462b-8e57-7e95b9196605" />
 
 
-### RESULT:
+
+## RESULT:
+Thus, the image captioning prototype was successfully developed using the BLIP pre-trained model and Gradio framework. The application accepts user-uploaded images and automatically generates meaningful textual descriptions.
